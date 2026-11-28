@@ -1,0 +1,2655 @@
+{
+  "toolkit_revision": "b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720",
+  "pages": [
+    {
+      "page": "n0",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n0/mode/1up",
+      "attempts": [],
+      "status": "front matter, binding or blank"
+    },
+    {
+      "page": "n1",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n1/mode/1up",
+      "attempts": [],
+      "status": "front matter, binding or blank"
+    },
+    {
+      "page": "n2",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n2/mode/1up",
+      "attempts": [],
+      "status": "front matter, binding or blank"
+    },
+    {
+      "page": "n3",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n3/mode/1up",
+      "attempts": [],
+      "status": "front matter, binding or blank"
+    },
+    {
+      "page": "n4",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n4/mode/1up",
+      "attempts": [],
+      "status": "front matter, binding or blank"
+    },
+    {
+      "page": "n5",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n5/mode/1up",
+      "attempts": [],
+      "status": "front matter, binding or blank"
+    },
+    {
+      "page": "n6",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n6/mode/1up",
+      "attempts": [],
+      "status": "front matter, binding or blank"
+    },
+    {
+      "page": "n7",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n7/mode/1up",
+      "attempts": [],
+      "status": "front matter, binding or blank"
+    },
+    {
+      "page": "n8",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n8/mode/1up",
+      "attempts": [],
+      "status": "front matter, binding or blank"
+    },
+    {
+      "page": "n9",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n9/mode/1up",
+      "attempts": [],
+      "status": "front matter, binding or blank"
+    },
+    {
+      "page": "n10",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n10/mode/1up",
+      "attempts": [],
+      "status": "front matter, binding or blank"
+    },
+    {
+      "page": "n11",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n11/mode/1up",
+      "attempts": [
+        {
+          "layout": "drawing",
+          "candidates": [
+            {
+              "name": "n11_d1",
+              "box": [
+                0,
+                87,
+                909,
+                1302
+              ],
+              "angle": 0.0,
+              "rows": 161,
+              "cols": 120,
+              "pitch_x": 7.58,
+              "pitch_y": 7.58,
+              "threshold": 0.255,
+              "uncertain": 2979,
+              "fill": 0.414,
+              "grid": "patterns/books/quinty1527_n11_d1.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1537
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n12",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n12/mode/1up",
+      "attempts": [
+        {
+          "layout": "drawing",
+          "candidates": [
+            {
+              "name": "n12_d1",
+              "box": [
+                148,
+                17,
+                1067,
+                1547
+              ],
+              "angle": 0.0,
+              "rows": 200,
+              "cols": 120,
+              "pitch_x": 7.66,
+              "pitch_y": 7.66,
+              "threshold": 0.263,
+              "uncertain": 2570,
+              "fill": 0.335,
+              "grid": "patterns/books/quinty1527_n12_d1.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1575
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n13",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n13/mode/1up",
+      "attempts": [
+        {
+          "layout": "drawing",
+          "candidates": [
+            {
+              "name": "n13_d1",
+              "box": [
+                174,
+                109,
+                911,
+                1290
+              ],
+              "angle": 0.0,
+              "rows": 193,
+              "cols": 120,
+              "pitch_x": 6.14,
+              "pitch_y": 6.14,
+              "threshold": 0.251,
+              "uncertain": 4188,
+              "fill": 0.518,
+              "grid": "patterns/books/quinty1527_n13_d1.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1559
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n14",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n14/mode/1up",
+      "attempts": [
+        {
+          "layout": "drawing",
+          "candidates": [
+            {
+              "name": "n14_d1",
+              "box": [
+                167,
+                18,
+                1067,
+                1548
+              ],
+              "angle": 0.0,
+              "rows": 204,
+              "cols": 120,
+              "pitch_x": 7.5,
+              "pitch_y": 7.5,
+              "threshold": 0.263,
+              "uncertain": 2925,
+              "fill": 0.341,
+              "grid": "patterns/books/quinty1527_n14_d1.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1575
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n15",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n15/mode/1up",
+      "attempts": [
+        {
+          "layout": "drawing",
+          "candidates": [
+            {
+              "name": "n15_d1",
+              "box": [
+                184,
+                113,
+                900,
+                1306
+              ],
+              "angle": 0.0,
+              "rows": 200,
+              "cols": 120,
+              "pitch_x": 5.97,
+              "pitch_y": 5.97,
+              "threshold": 0.263,
+              "uncertain": 3677,
+              "fill": 0.499,
+              "grid": "patterns/books/quinty1527_n15_d1.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1555
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n16",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n16/mode/1up",
+      "attempts": [
+        {
+          "layout": "drawing",
+          "candidates": [
+            {
+              "name": "n16_d1",
+              "box": [
+                662,
+                541,
+                4196,
+                5578
+              ],
+              "angle": 0.0,
+              "rows": 172,
+              "cols": 120,
+              "pitch_x": 29.45,
+              "pitch_y": 29.45,
+              "threshold": 0.235,
+              "uncertain": 1525,
+              "fill": 0.133,
+              "grid": "patterns/books/quinty1527_n16_d1.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        4267,
+        6300
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n17",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n17/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n17_b1",
+              "box": [
+                196,
+                125,
+                916,
+                1273
+              ],
+              "angle": -0.35000000000000764,
+              "rows": 17,
+              "cols": 39,
+              "pitch_x": 17.87,
+              "pitch_y": 17.87,
+              "threshold": 0.596,
+              "uncertain": 157,
+              "fill": 0.383,
+              "grid": "patterns/books/quinty1527_n17_b1.txt"
+            },
+            {
+              "name": "n17_b2",
+              "box": [
+                196,
+                125,
+                916,
+                1273
+              ],
+              "angle": -0.35000000000000764,
+              "rows": 33,
+              "cols": 39,
+              "pitch_x": 17.87,
+              "pitch_y": 17.87,
+              "threshold": 0.596,
+              "uncertain": 362,
+              "fill": 0.465,
+              "grid": "patterns/books/quinty1527_n17_b2.txt"
+            },
+            {
+              "name": "n17_b3",
+              "box": [
+                196,
+                125,
+                916,
+                1273
+              ],
+              "angle": -0.35000000000000764,
+              "rows": 12,
+              "cols": 40,
+              "pitch_x": 17.87,
+              "pitch_y": 17.87,
+              "threshold": 0.596,
+              "uncertain": 110,
+              "fill": 0.419,
+              "grid": "patterns/books/quinty1527_n17_b3.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1555
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n18",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n18/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n18_b1",
+              "box": [
+                149,
+                415,
+                877,
+                1297
+              ],
+              "angle": -0.5000000000000071,
+              "rows": 4,
+              "cols": 27,
+              "pitch_x": 26.24,
+              "pitch_y": 26.24,
+              "threshold": 0.545,
+              "uncertain": 34,
+              "fill": 0.38,
+              "grid": "patterns/books/quinty1527_n18_b1.txt"
+            },
+            {
+              "name": "n18_b2",
+              "box": [
+                149,
+                415,
+                877,
+                1297
+              ],
+              "angle": -0.5000000000000071,
+              "rows": 29,
+              "cols": 28,
+              "pitch_x": 26.24,
+              "pitch_y": 26.24,
+              "threshold": 0.545,
+              "uncertain": 145,
+              "fill": 0.505,
+              "grid": "patterns/books/quinty1527_n18_b2.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1583
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n19",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n19/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n19_b1",
+              "box": [
+                190,
+                139,
+                919,
+                1273
+              ],
+              "angle": -0.250000000000008,
+              "rows": 15,
+              "cols": 41,
+              "pitch_x": 17.4,
+              "pitch_y": 17.4,
+              "threshold": 0.557,
+              "uncertain": 167,
+              "fill": 0.467,
+              "grid": "patterns/books/quinty1527_n19_b1.txt"
+            },
+            {
+              "name": "n19_b2",
+              "box": [
+                190,
+                139,
+                919,
+                1273
+              ],
+              "angle": -0.250000000000008,
+              "rows": 19,
+              "cols": 40,
+              "pitch_x": 17.4,
+              "pitch_y": 17.4,
+              "threshold": 0.557,
+              "uncertain": 158,
+              "fill": 0.5,
+              "grid": "patterns/books/quinty1527_n19_b2.txt"
+            },
+            {
+              "name": "n19_b3",
+              "box": [
+                190,
+                139,
+                919,
+                1273
+              ],
+              "angle": -0.250000000000008,
+              "rows": 29,
+              "cols": 42,
+              "pitch_x": 17.4,
+              "pitch_y": 17.4,
+              "threshold": 0.557,
+              "uncertain": 249,
+              "fill": 0.551,
+              "grid": "patterns/books/quinty1527_n19_b3.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1558
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n20",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n20/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n20_b1",
+              "box": [
+                148,
+                470,
+                882,
+                1280
+              ],
+              "angle": -8.881784197001252e-15,
+              "rows": 8,
+              "cols": 38,
+              "pitch_x": 18.62,
+              "pitch_y": 18.62,
+              "threshold": 0.624,
+              "uncertain": 86,
+              "fill": 0.543,
+              "grid": "patterns/books/quinty1527_n20_b1.txt"
+            },
+            {
+              "name": "n20_b2",
+              "box": [
+                148,
+                470,
+                882,
+                1280
+              ],
+              "angle": -8.881784197001252e-15,
+              "rows": 7,
+              "cols": 39,
+              "pitch_x": 18.62,
+              "pitch_y": 18.62,
+              "threshold": 0.624,
+              "uncertain": 79,
+              "fill": 0.469,
+              "grid": "patterns/books/quinty1527_n20_b2.txt"
+            },
+            {
+              "name": "n20_b3",
+              "box": [
+                148,
+                470,
+                882,
+                1280
+              ],
+              "angle": -8.881784197001252e-15,
+              "rows": 13,
+              "cols": 39,
+              "pitch_x": 18.62,
+              "pitch_y": 18.62,
+              "threshold": 0.624,
+              "uncertain": 135,
+              "fill": 0.412,
+              "grid": "patterns/books/quinty1527_n20_b3.txt"
+            },
+            {
+              "name": "n20_b4",
+              "box": [
+                148,
+                470,
+                882,
+                1280
+              ],
+              "angle": -8.881784197001252e-15,
+              "rows": 12,
+              "cols": 39,
+              "pitch_x": 18.62,
+              "pitch_y": 18.62,
+              "threshold": 0.624,
+              "uncertain": 85,
+              "fill": 0.581,
+              "grid": "patterns/books/quinty1527_n20_b4.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1564
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n21",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n21/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n21_b1",
+              "box": [
+                182,
+                475,
+                904,
+                1272
+              ],
+              "angle": -1.400000000000004,
+              "rows": 13,
+              "cols": 35,
+              "pitch_x": 20.76,
+              "pitch_y": 20.76,
+              "threshold": 0.675,
+              "uncertain": 134,
+              "fill": 0.499,
+              "grid": "patterns/books/quinty1527_n21_b1.txt"
+            },
+            {
+              "name": "n21_b2",
+              "box": [
+                182,
+                475,
+                904,
+                1272
+              ],
+              "angle": -1.400000000000004,
+              "rows": 20,
+              "cols": 35,
+              "pitch_x": 20.76,
+              "pitch_y": 20.76,
+              "threshold": 0.675,
+              "uncertain": 249,
+              "fill": 0.496,
+              "grid": "patterns/books/quinty1527_n21_b2.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1558
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n22",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n22/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": []
+        },
+        {
+          "layout": "drawing",
+          "candidates": [
+            {
+              "name": "n22_d1",
+              "box": [
+                149,
+                15,
+                1067,
+                1550
+              ],
+              "angle": 0.0,
+              "rows": 201,
+              "cols": 120,
+              "pitch_x": 7.65,
+              "pitch_y": 7.65,
+              "threshold": 0.306,
+              "uncertain": 1571,
+              "fill": 0.245,
+              "grid": "patterns/books/quinty1527_n22_d1.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1572
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n23",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n23/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n23_b1",
+              "box": [
+                172,
+                128,
+                889,
+                1271
+              ],
+              "angle": -0.20000000000000817,
+              "rows": 6,
+              "cols": 35,
+              "pitch_x": 20.51,
+              "pitch_y": 20.51,
+              "threshold": 0.325,
+              "uncertain": 65,
+              "fill": 0.69,
+              "grid": "patterns/books/quinty1527_n23_b1.txt"
+            },
+            {
+              "name": "n23_b2",
+              "box": [
+                172,
+                128,
+                889,
+                1271
+              ],
+              "angle": -0.20000000000000817,
+              "rows": 27,
+              "cols": 35,
+              "pitch_x": 20.51,
+              "pitch_y": 20.51,
+              "threshold": 0.325,
+              "uncertain": 269,
+              "fill": 0.596,
+              "grid": "patterns/books/quinty1527_n23_b2.txt"
+            },
+            {
+              "name": "n23_b3",
+              "box": [
+                172,
+                128,
+                889,
+                1271
+              ],
+              "angle": -0.20000000000000817,
+              "rows": 17,
+              "cols": 35,
+              "pitch_x": 20.51,
+              "pitch_y": 20.51,
+              "threshold": 0.325,
+              "uncertain": 124,
+              "fill": 0.724,
+              "grid": "patterns/books/quinty1527_n23_b3.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1558
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n24",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n24/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n24_b1",
+              "box": [
+                729,
+                441,
+                3571,
+                5100
+              ],
+              "angle": -0.6500000000000066,
+              "rows": 85,
+              "cols": 59,
+              "pitch_x": 47.99,
+              "pitch_y": 47.99,
+              "threshold": 0.549,
+              "uncertain": 618,
+              "fill": 0.405,
+              "grid": "patterns/books/quinty1527_n24_b1.txt"
+            },
+            {
+              "name": "n24_b2",
+              "box": [
+                729,
+                441,
+                3571,
+                5100
+              ],
+              "angle": -0.6500000000000066,
+              "rows": 11,
+              "cols": 59,
+              "pitch_x": 47.99,
+              "pitch_y": 47.99,
+              "threshold": 0.549,
+              "uncertain": 116,
+              "fill": 0.51,
+              "grid": "patterns/books/quinty1527_n24_b2.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        4267,
+        6200
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n25",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n25/mode/1up",
+      "attempts": [
+        {
+          "layout": "drawing",
+          "candidates": [
+            {
+              "name": "n25_d1",
+              "box": [
+                176,
+                129,
+                905,
+                1353
+              ],
+              "angle": 0.0,
+              "rows": 202,
+              "cols": 120,
+              "pitch_x": 6.08,
+              "pitch_y": 6.08,
+              "threshold": 0.216,
+              "uncertain": 2336,
+              "fill": 0.253,
+              "grid": "patterns/books/quinty1527_n25_d1.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1558
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n26",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n26/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n26_b1",
+              "box": [
+                157,
+                139,
+                875,
+                1322
+              ],
+              "angle": 0.4499999999999895,
+              "rows": 141,
+              "cols": 88,
+              "pitch_x": 8.16,
+              "pitch_y": 8.16,
+              "threshold": 0.447,
+              "uncertain": 1414,
+              "fill": 0.579,
+              "grid": "patterns/books/quinty1527_n26_b1.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1563
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n27",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n27/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n27_b1",
+              "box": [
+                189,
+                123,
+                901,
+                1299
+              ],
+              "angle": -0.4500000000000073,
+              "rows": 40,
+              "cols": 77,
+              "pitch_x": 9.3,
+              "pitch_y": 9.3,
+              "threshold": 0.447,
+              "uncertain": 297,
+              "fill": 0.725,
+              "grid": "patterns/books/quinty1527_n27_b1.txt"
+            },
+            {
+              "name": "n27_b2",
+              "box": [
+                189,
+                123,
+                901,
+                1299
+              ],
+              "angle": -0.4500000000000073,
+              "rows": 11,
+              "cols": 76,
+              "pitch_x": 9.3,
+              "pitch_y": 9.3,
+              "threshold": 0.447,
+              "uncertain": 201,
+              "fill": 0.368,
+              "grid": "patterns/books/quinty1527_n27_b2.txt"
+            },
+            {
+              "name": "n27_b3",
+              "box": [
+                189,
+                123,
+                901,
+                1299
+              ],
+              "angle": -0.4500000000000073,
+              "rows": 23,
+              "cols": 76,
+              "pitch_x": 9.3,
+              "pitch_y": 9.3,
+              "threshold": 0.447,
+              "uncertain": 143,
+              "fill": 0.685,
+              "grid": "patterns/books/quinty1527_n27_b3.txt"
+            },
+            {
+              "name": "n27_b4",
+              "box": [
+                189,
+                123,
+                901,
+                1299
+              ],
+              "angle": -0.4500000000000073,
+              "rows": 15,
+              "cols": 76,
+              "pitch_x": 9.3,
+              "pitch_y": 9.3,
+              "threshold": 0.447,
+              "uncertain": 157,
+              "fill": 0.254,
+              "grid": "patterns/books/quinty1527_n27_b4.txt"
+            },
+            {
+              "name": "n27_b5",
+              "box": [
+                189,
+                123,
+                901,
+                1299
+              ],
+              "angle": -0.4500000000000073,
+              "rows": 19,
+              "cols": 76,
+              "pitch_x": 9.3,
+              "pitch_y": 9.3,
+              "threshold": 0.447,
+              "uncertain": 69,
+              "fill": 0.642,
+              "grid": "patterns/books/quinty1527_n27_b5.txt"
+            },
+            {
+              "name": "n27_b6",
+              "box": [
+                189,
+                123,
+                901,
+                1299
+              ],
+              "angle": -0.4500000000000073,
+              "rows": 12,
+              "cols": 77,
+              "pitch_x": 9.3,
+              "pitch_y": 9.3,
+              "threshold": 0.447,
+              "uncertain": 132,
+              "fill": 0.42,
+              "grid": "patterns/books/quinty1527_n27_b6.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1562
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n28",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n28/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n28_b1",
+              "box": [
+                158,
+                122,
+                875,
+                1302
+              ],
+              "angle": -8.881784197001252e-15,
+              "rows": 60,
+              "cols": 77,
+              "pitch_x": 9.34,
+              "pitch_y": 9.34,
+              "threshold": 0.471,
+              "uncertain": 760,
+              "fill": 0.265,
+              "grid": "patterns/books/quinty1527_n28_b1.txt"
+            },
+            {
+              "name": "n28_b2",
+              "box": [
+                158,
+                122,
+                875,
+                1302
+              ],
+              "angle": -8.881784197001252e-15,
+              "rows": 56,
+              "cols": 76,
+              "pitch_x": 9.34,
+              "pitch_y": 9.34,
+              "threshold": 0.471,
+              "uncertain": 333,
+              "fill": 0.25,
+              "grid": "patterns/books/quinty1527_n28_b2.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1568
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n29",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n29/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n29_b1",
+              "box": [
+                177,
+                124,
+                902,
+                1308
+              ],
+              "angle": -0.40000000000000746,
+              "rows": 45,
+              "cols": 94,
+              "pitch_x": 7.86,
+              "pitch_y": 7.86,
+              "threshold": 0.459,
+              "uncertain": 359,
+              "fill": 0.483,
+              "grid": "patterns/books/quinty1527_n29_b1.txt"
+            },
+            {
+              "name": "n29_b2",
+              "box": [
+                177,
+                124,
+                902,
+                1308
+              ],
+              "angle": -0.40000000000000746,
+              "rows": 75,
+              "cols": 93,
+              "pitch_x": 7.86,
+              "pitch_y": 7.86,
+              "threshold": 0.459,
+              "uncertain": 312,
+              "fill": 0.55,
+              "grid": "patterns/books/quinty1527_n29_b2.txt"
+            },
+            {
+              "name": "n29_b3",
+              "box": [
+                177,
+                124,
+                902,
+                1308
+              ],
+              "angle": -0.40000000000000746,
+              "rows": 18,
+              "cols": 93,
+              "pitch_x": 7.86,
+              "pitch_y": 7.86,
+              "threshold": 0.459,
+              "uncertain": 170,
+              "fill": 0.588,
+              "grid": "patterns/books/quinty1527_n29_b3.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1573
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n30",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n30/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n30_b1",
+              "box": [
+                161,
+                119,
+                884,
+                1295
+              ],
+              "angle": 0.3499999999999899,
+              "rows": 5,
+              "cols": 84,
+              "pitch_x": 8.44,
+              "pitch_y": 8.44,
+              "threshold": 0.451,
+              "uncertain": 98,
+              "fill": 0.374,
+              "grid": "patterns/books/quinty1527_n30_b1.txt"
+            },
+            {
+              "name": "n30_b2",
+              "box": [
+                161,
+                119,
+                884,
+                1295
+              ],
+              "angle": 0.3499999999999899,
+              "rows": 16,
+              "cols": 84,
+              "pitch_x": 8.44,
+              "pitch_y": 8.44,
+              "threshold": 0.451,
+              "uncertain": 219,
+              "fill": 0.254,
+              "grid": "patterns/books/quinty1527_n30_b2.txt"
+            },
+            {
+              "name": "n30_b3",
+              "box": [
+                161,
+                119,
+                884,
+                1295
+              ],
+              "angle": 0.3499999999999899,
+              "rows": 5,
+              "cols": 84,
+              "pitch_x": 8.44,
+              "pitch_y": 8.44,
+              "threshold": 0.451,
+              "uncertain": 41,
+              "fill": 0.224,
+              "grid": "patterns/books/quinty1527_n30_b3.txt"
+            },
+            {
+              "name": "n30_b4",
+              "box": [
+                161,
+                119,
+                884,
+                1295
+              ],
+              "angle": 0.3499999999999899,
+              "rows": 18,
+              "cols": 84,
+              "pitch_x": 8.44,
+              "pitch_y": 8.44,
+              "threshold": 0.451,
+              "uncertain": 86,
+              "fill": 0.672,
+              "grid": "patterns/books/quinty1527_n30_b4.txt"
+            },
+            {
+              "name": "n30_b5",
+              "box": [
+                161,
+                119,
+                884,
+                1295
+              ],
+              "angle": 0.3499999999999899,
+              "rows": 16,
+              "cols": 83,
+              "pitch_x": 8.44,
+              "pitch_y": 8.44,
+              "threshold": 0.451,
+              "uncertain": 291,
+              "fill": 0.347,
+              "grid": "patterns/books/quinty1527_n30_b5.txt"
+            },
+            {
+              "name": "n30_b6",
+              "box": [
+                161,
+                119,
+                884,
+                1295
+              ],
+              "angle": 0.3499999999999899,
+              "rows": 18,
+              "cols": 82,
+              "pitch_x": 8.44,
+              "pitch_y": 8.44,
+              "threshold": 0.451,
+              "uncertain": 319,
+              "fill": 0.472,
+              "grid": "patterns/books/quinty1527_n30_b6.txt"
+            },
+            {
+              "name": "n30_b7",
+              "box": [
+                161,
+                119,
+                884,
+                1295
+              ],
+              "angle": 0.3499999999999899,
+              "rows": 18,
+              "cols": 83,
+              "pitch_x": 8.44,
+              "pitch_y": 8.44,
+              "threshold": 0.451,
+              "uncertain": 165,
+              "fill": 0.424,
+              "grid": "patterns/books/quinty1527_n30_b7.txt"
+            },
+            {
+              "name": "n30_b8",
+              "box": [
+                161,
+                119,
+                884,
+                1295
+              ],
+              "angle": 0.3499999999999899,
+              "rows": 17,
+              "cols": 84,
+              "pitch_x": 8.44,
+              "pitch_y": 8.44,
+              "threshold": 0.451,
+              "uncertain": 147,
+              "fill": 0.359,
+              "grid": "patterns/books/quinty1527_n30_b8.txt"
+            },
+            {
+              "name": "n30_b9",
+              "box": [
+                161,
+                119,
+                884,
+                1295
+              ],
+              "angle": 0.3499999999999899,
+              "rows": 11,
+              "cols": 84,
+              "pitch_x": 8.44,
+              "pitch_y": 8.44,
+              "threshold": 0.451,
+              "uncertain": 125,
+              "fill": 0.34,
+              "grid": "patterns/books/quinty1527_n30_b9.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1571
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n31",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n31/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n31_b1",
+              "box": [
+                185,
+                143,
+                897,
+                1323
+              ],
+              "angle": -8.881784197001252e-15,
+              "rows": 144,
+              "cols": 87,
+              "pitch_x": 8.04,
+              "pitch_y": 8.04,
+              "threshold": 0.451,
+              "uncertain": 883,
+              "fill": 0.602,
+              "grid": "patterns/books/quinty1527_n31_b1.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1571
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n32",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n32/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n32_b1",
+              "box": [
+                166,
+                143,
+                880,
+                1314
+              ],
+              "angle": -0.5000000000000071,
+              "rows": 77,
+              "cols": 102,
+              "pitch_x": 6.67,
+              "pitch_y": 6.67,
+              "threshold": 0.443,
+              "uncertain": 1477,
+              "fill": 0.418,
+              "grid": "patterns/books/quinty1527_n32_b1.txt"
+            },
+            {
+              "name": "n32_b2",
+              "box": [
+                166,
+                143,
+                880,
+                1314
+              ],
+              "angle": -0.5000000000000071,
+              "rows": 84,
+              "cols": 104,
+              "pitch_x": 6.67,
+              "pitch_y": 6.67,
+              "threshold": 0.443,
+              "uncertain": 952,
+              "fill": 0.62,
+              "grid": "patterns/books/quinty1527_n32_b2.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1563
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n33",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n33/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n33_b1",
+              "box": [
+                172,
+                144,
+                899,
+                1329
+              ],
+              "angle": -0.3000000000000078,
+              "rows": 71,
+              "cols": 86,
+              "pitch_x": 8.29,
+              "pitch_y": 8.29,
+              "threshold": 0.439,
+              "uncertain": 511,
+              "fill": 0.646,
+              "grid": "patterns/books/quinty1527_n33_b1.txt"
+            },
+            {
+              "name": "n33_b2",
+              "box": [
+                172,
+                144,
+                899,
+                1329
+              ],
+              "angle": -0.3000000000000078,
+              "rows": 69,
+              "cols": 87,
+              "pitch_x": 8.29,
+              "pitch_y": 8.29,
+              "threshold": 0.439,
+              "uncertain": 579,
+              "fill": 0.637,
+              "grid": "patterns/books/quinty1527_n33_b2.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1573
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n34",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n34/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n34_b1",
+              "box": [
+                170,
+                132,
+                901,
+                1312
+              ],
+              "angle": -0.3000000000000078,
+              "rows": 75,
+              "cols": 94,
+              "pitch_x": 7.71,
+              "pitch_y": 7.71,
+              "threshold": 0.463,
+              "uncertain": 450,
+              "fill": 0.612,
+              "grid": "patterns/books/quinty1527_n34_b1.txt"
+            },
+            {
+              "name": "n34_b2",
+              "box": [
+                170,
+                132,
+                901,
+                1312
+              ],
+              "angle": -0.3000000000000078,
+              "rows": 75,
+              "cols": 94,
+              "pitch_x": 7.71,
+              "pitch_y": 7.71,
+              "threshold": 0.463,
+              "uncertain": 340,
+              "fill": 0.597,
+              "grid": "patterns/books/quinty1527_n34_b2.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1563
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n35",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n35/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n35_b1",
+              "box": [
+                172,
+                113,
+                886,
+                1310
+              ],
+              "angle": -0.35000000000000764,
+              "rows": 49,
+              "cols": 88,
+              "pitch_x": 7.82,
+              "pitch_y": 7.82,
+              "threshold": 0.455,
+              "uncertain": 864,
+              "fill": 0.308,
+              "grid": "patterns/books/quinty1527_n35_b1.txt"
+            },
+            {
+              "name": "n35_b2",
+              "box": [
+                172,
+                113,
+                886,
+                1310
+              ],
+              "angle": -0.35000000000000764,
+              "rows": 44,
+              "cols": 87,
+              "pitch_x": 7.82,
+              "pitch_y": 7.82,
+              "threshold": 0.455,
+              "uncertain": 475,
+              "fill": 0.597,
+              "grid": "patterns/books/quinty1527_n35_b2.txt"
+            },
+            {
+              "name": "n35_b3",
+              "box": [
+                172,
+                113,
+                886,
+                1310
+              ],
+              "angle": -0.35000000000000764,
+              "rows": 43,
+              "cols": 88,
+              "pitch_x": 7.82,
+              "pitch_y": 7.82,
+              "threshold": 0.455,
+              "uncertain": 850,
+              "fill": 0.29,
+              "grid": "patterns/books/quinty1527_n35_b3.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1573
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n36",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n36/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n36_b1",
+              "box": [
+                155,
+                116,
+                878,
+                1307
+              ],
+              "angle": 0.14999999999999059,
+              "rows": 46,
+              "cols": 81,
+              "pitch_x": 8.79,
+              "pitch_y": 8.79,
+              "threshold": 0.455,
+              "uncertain": 407,
+              "fill": 0.277,
+              "grid": "patterns/books/quinty1527_n36_b1.txt"
+            },
+            {
+              "name": "n36_b2",
+              "box": [
+                155,
+                116,
+                878,
+                1307
+              ],
+              "angle": 0.14999999999999059,
+              "rows": 38,
+              "cols": 81,
+              "pitch_x": 8.79,
+              "pitch_y": 8.79,
+              "threshold": 0.455,
+              "uncertain": 137,
+              "fill": 0.744,
+              "grid": "patterns/books/quinty1527_n36_b2.txt"
+            },
+            {
+              "name": "n36_b3",
+              "box": [
+                155,
+                116,
+                878,
+                1307
+              ],
+              "angle": 0.14999999999999059,
+              "rows": 40,
+              "cols": 81,
+              "pitch_x": 8.79,
+              "pitch_y": 8.79,
+              "threshold": 0.455,
+              "uncertain": 402,
+              "fill": 0.278,
+              "grid": "patterns/books/quinty1527_n36_b3.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1563
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n37",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n37/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n37_b1",
+              "box": [
+                183,
+                126,
+                908,
+                1306
+              ],
+              "angle": -0.7000000000000064,
+              "rows": 151,
+              "cols": 91,
+              "pitch_x": 7.81,
+              "pitch_y": 7.81,
+              "threshold": 0.435,
+              "uncertain": 1960,
+              "fill": 0.575,
+              "grid": "patterns/books/quinty1527_n37_b1.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1573
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n38",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n38/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n38_b1",
+              "box": [
+                160,
+                129,
+                872,
+                1304
+              ],
+              "angle": -8.881784197001252e-15,
+              "rows": 89,
+              "cols": 84,
+              "pitch_x": 8.5,
+              "pitch_y": 8.5,
+              "threshold": 0.447,
+              "uncertain": 946,
+              "fill": 0.419,
+              "grid": "patterns/books/quinty1527_n38_b1.txt"
+            },
+            {
+              "name": "n38_b2",
+              "box": [
+                160,
+                129,
+                872,
+                1304
+              ],
+              "angle": -8.881784197001252e-15,
+              "rows": 46,
+              "cols": 84,
+              "pitch_x": 8.5,
+              "pitch_y": 8.5,
+              "threshold": 0.447,
+              "uncertain": 129,
+              "fill": 0.739,
+              "grid": "patterns/books/quinty1527_n38_b2.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1563
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n39",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n39/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n39_b1",
+              "box": [
+                178,
+                141,
+                902,
+                1332
+              ],
+              "angle": -8.881784197001252e-15,
+              "rows": 133,
+              "cols": 83,
+              "pitch_x": 8.49,
+              "pitch_y": 8.49,
+              "threshold": 0.459,
+              "uncertain": 1562,
+              "fill": 0.549,
+              "grid": "patterns/books/quinty1527_n39_b1.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1583
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n40",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n40/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n40_b1",
+              "box": [
+                158,
+                132,
+                883,
+                1301
+              ],
+              "angle": -0.6000000000000068,
+              "rows": 140,
+              "cols": 91,
+              "pitch_x": 7.86,
+              "pitch_y": 7.86,
+              "threshold": 0.455,
+              "uncertain": 982,
+              "fill": 0.637,
+              "grid": "patterns/books/quinty1527_n40_b1.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1563
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n41",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n41/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n41_b1",
+              "box": [
+                179,
+                743,
+                898,
+                1316
+              ],
+              "angle": -1.3000000000000043,
+              "rows": 75,
+              "cols": 92,
+              "pitch_x": 8.01,
+              "pitch_y": 8.01,
+              "threshold": 0.439,
+              "uncertain": 587,
+              "fill": 0.633,
+              "grid": "patterns/books/quinty1527_n41_b1.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1575
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n42",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n42/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n42_b1",
+              "box": [
+                171,
+                123,
+                882,
+                1303
+              ],
+              "angle": 0.1999999999999904,
+              "rows": 72,
+              "cols": 88,
+              "pitch_x": 7.95,
+              "pitch_y": 7.95,
+              "threshold": 0.431,
+              "uncertain": 668,
+              "fill": 0.625,
+              "grid": "patterns/books/quinty1527_n42_b1.txt"
+            },
+            {
+              "name": "n42_b2",
+              "box": [
+                171,
+                123,
+                882,
+                1303
+              ],
+              "angle": 0.1999999999999904,
+              "rows": 68,
+              "cols": 87,
+              "pitch_x": 7.95,
+              "pitch_y": 7.95,
+              "threshold": 0.431,
+              "uncertain": 510,
+              "fill": 0.611,
+              "grid": "patterns/books/quinty1527_n42_b2.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1563
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n43",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n43/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n43_b1",
+              "box": [
+                185,
+                129,
+                894,
+                1312
+              ],
+              "angle": 0.3499999999999899,
+              "rows": 140,
+              "cols": 87,
+              "pitch_x": 8.19,
+              "pitch_y": 8.19,
+              "threshold": 0.467,
+              "uncertain": 1852,
+              "fill": 0.411,
+              "grid": "patterns/books/quinty1527_n43_b1.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1575
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n44",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n44/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n44_b1",
+              "box": [
+                166,
+                127,
+                885,
+                1309
+              ],
+              "angle": -0.8500000000000059,
+              "rows": 5,
+              "cols": 82,
+              "pitch_x": 8.88,
+              "pitch_y": 8.88,
+              "threshold": 0.439,
+              "uncertain": 74,
+              "fill": 0.522,
+              "grid": "patterns/books/quinty1527_n44_b1.txt"
+            },
+            {
+              "name": "n44_b2",
+              "box": [
+                166,
+                127,
+                885,
+                1309
+              ],
+              "angle": -0.8500000000000059,
+              "rows": 54,
+              "cols": 82,
+              "pitch_x": 8.88,
+              "pitch_y": 8.88,
+              "threshold": 0.439,
+              "uncertain": 540,
+              "fill": 0.507,
+              "grid": "patterns/books/quinty1527_n44_b2.txt"
+            },
+            {
+              "name": "n44_b3",
+              "box": [
+                166,
+                127,
+                885,
+                1309
+              ],
+              "angle": -0.8500000000000059,
+              "rows": 19,
+              "cols": 82,
+              "pitch_x": 8.88,
+              "pitch_y": 8.88,
+              "threshold": 0.439,
+              "uncertain": 88,
+              "fill": 0.555,
+              "grid": "patterns/books/quinty1527_n44_b3.txt"
+            },
+            {
+              "name": "n44_b4",
+              "box": [
+                166,
+                127,
+                885,
+                1309
+              ],
+              "angle": -0.8500000000000059,
+              "rows": 25,
+              "cols": 82,
+              "pitch_x": 8.88,
+              "pitch_y": 8.88,
+              "threshold": 0.439,
+              "uncertain": 203,
+              "fill": 0.335,
+              "grid": "patterns/books/quinty1527_n44_b4.txt"
+            },
+            {
+              "name": "n44_b5",
+              "box": [
+                166,
+                127,
+                885,
+                1309
+              ],
+              "angle": -0.8500000000000059,
+              "rows": 19,
+              "cols": 82,
+              "pitch_x": 8.88,
+              "pitch_y": 8.88,
+              "threshold": 0.439,
+              "uncertain": 56,
+              "fill": 0.722,
+              "grid": "patterns/books/quinty1527_n44_b5.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1563
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n45",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n45/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n45_b1",
+              "box": [
+                189,
+                105,
+                924,
+                1312
+              ],
+              "angle": -0.7500000000000062,
+              "rows": 18,
+              "cols": 79,
+              "pitch_x": 9.21,
+              "pitch_y": 9.21,
+              "threshold": 0.471,
+              "uncertain": 119,
+              "fill": 0.518,
+              "grid": "patterns/books/quinty1527_n45_b1.txt"
+            },
+            {
+              "name": "n45_b2",
+              "box": [
+                189,
+                105,
+                924,
+                1312
+              ],
+              "angle": -0.7500000000000062,
+              "rows": 17,
+              "cols": 78,
+              "pitch_x": 9.21,
+              "pitch_y": 9.21,
+              "threshold": 0.471,
+              "uncertain": 58,
+              "fill": 0.338,
+              "grid": "patterns/books/quinty1527_n45_b2.txt"
+            },
+            {
+              "name": "n45_b3",
+              "box": [
+                189,
+                105,
+                924,
+                1312
+              ],
+              "angle": -0.7500000000000062,
+              "rows": 17,
+              "cols": 78,
+              "pitch_x": 9.21,
+              "pitch_y": 9.21,
+              "threshold": 0.471,
+              "uncertain": 13,
+              "fill": 0.599,
+              "grid": "patterns/books/quinty1527_n45_b3.txt"
+            },
+            {
+              "name": "n45_b4",
+              "box": [
+                189,
+                105,
+                924,
+                1312
+              ],
+              "angle": -0.7500000000000062,
+              "rows": 17,
+              "cols": 78,
+              "pitch_x": 9.21,
+              "pitch_y": 9.21,
+              "threshold": 0.471,
+              "uncertain": 49,
+              "fill": 0.331,
+              "grid": "patterns/books/quinty1527_n45_b4.txt"
+            },
+            {
+              "name": "n45_b5",
+              "box": [
+                189,
+                105,
+                924,
+                1312
+              ],
+              "angle": -0.7500000000000062,
+              "rows": 17,
+              "cols": 78,
+              "pitch_x": 9.21,
+              "pitch_y": 9.21,
+              "threshold": 0.471,
+              "uncertain": 17,
+              "fill": 0.646,
+              "grid": "patterns/books/quinty1527_n45_b5.txt"
+            },
+            {
+              "name": "n45_b6",
+              "box": [
+                189,
+                105,
+                924,
+                1312
+              ],
+              "angle": -0.7500000000000062,
+              "rows": 19,
+              "cols": 79,
+              "pitch_x": 9.21,
+              "pitch_y": 9.21,
+              "threshold": 0.471,
+              "uncertain": 131,
+              "fill": 0.26,
+              "grid": "patterns/books/quinty1527_n45_b6.txt"
+            },
+            {
+              "name": "n45_b7",
+              "box": [
+                189,
+                105,
+                924,
+                1312
+              ],
+              "angle": -0.7500000000000062,
+              "rows": 11,
+              "cols": 79,
+              "pitch_x": 9.21,
+              "pitch_y": 9.21,
+              "threshold": 0.471,
+              "uncertain": 59,
+              "fill": 0.464,
+              "grid": "patterns/books/quinty1527_n45_b7.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1575
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n46",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n46/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n46_b1",
+              "box": [
+                167,
+                118,
+                878,
+                1307
+              ],
+              "angle": -0.6500000000000066,
+              "rows": 20,
+              "cols": 79,
+              "pitch_x": 9.12,
+              "pitch_y": 9.12,
+              "threshold": 0.451,
+              "uncertain": 256,
+              "fill": 0.358,
+              "grid": "patterns/books/quinty1527_n46_b1.txt"
+            },
+            {
+              "name": "n46_b2",
+              "box": [
+                167,
+                118,
+                878,
+                1307
+              ],
+              "angle": -0.6500000000000066,
+              "rows": 31,
+              "cols": 79,
+              "pitch_x": 9.12,
+              "pitch_y": 9.12,
+              "threshold": 0.451,
+              "uncertain": 263,
+              "fill": 0.577,
+              "grid": "patterns/books/quinty1527_n46_b2.txt"
+            },
+            {
+              "name": "n46_b3",
+              "box": [
+                167,
+                118,
+                878,
+                1307
+              ],
+              "angle": -0.6500000000000066,
+              "rows": 27,
+              "cols": 79,
+              "pitch_x": 9.12,
+              "pitch_y": 9.12,
+              "threshold": 0.451,
+              "uncertain": 298,
+              "fill": 0.418,
+              "grid": "patterns/books/quinty1527_n46_b3.txt"
+            },
+            {
+              "name": "n46_b4",
+              "box": [
+                167,
+                118,
+                878,
+                1307
+              ],
+              "angle": -0.6500000000000066,
+              "rows": 25,
+              "cols": 79,
+              "pitch_x": 9.12,
+              "pitch_y": 9.12,
+              "threshold": 0.451,
+              "uncertain": 204,
+              "fill": 0.382,
+              "grid": "patterns/books/quinty1527_n46_b4.txt"
+            },
+            {
+              "name": "n46_b5",
+              "box": [
+                167,
+                118,
+                878,
+                1307
+              ],
+              "angle": -0.6500000000000066,
+              "rows": 18,
+              "cols": 78,
+              "pitch_x": 9.12,
+              "pitch_y": 9.12,
+              "threshold": 0.451,
+              "uncertain": 263,
+              "fill": 0.397,
+              "grid": "patterns/books/quinty1527_n46_b5.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1563
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n47",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n47/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n47_b1",
+              "box": [
+                179,
+                128,
+                906,
+                1287
+              ],
+              "angle": -0.20000000000000817,
+              "rows": 109,
+              "cols": 76,
+              "pitch_x": 9.77,
+              "pitch_y": 9.77,
+              "threshold": 0.467,
+              "uncertain": 699,
+              "fill": 0.56,
+              "grid": "patterns/books/quinty1527_n47_b1.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1566
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n48",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n48/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n48_b1",
+              "box": [
+                155,
+                104,
+                881,
+                1285
+              ],
+              "angle": -0.800000000000006,
+              "rows": 76,
+              "cols": 84,
+              "pitch_x": 8.48,
+              "pitch_y": 8.48,
+              "threshold": 0.455,
+              "uncertain": 396,
+              "fill": 0.5,
+              "grid": "patterns/books/quinty1527_n48_b1.txt"
+            },
+            {
+              "name": "n48_b2",
+              "box": [
+                155,
+                104,
+                881,
+                1285
+              ],
+              "angle": -0.800000000000006,
+              "rows": 61,
+              "cols": 84,
+              "pitch_x": 8.48,
+              "pitch_y": 8.48,
+              "threshold": 0.455,
+              "uncertain": 483,
+              "fill": 0.647,
+              "grid": "patterns/books/quinty1527_n48_b2.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1563
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n49",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n49/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n49_b1",
+              "box": [
+                186,
+                114,
+                904,
+                1278
+              ],
+              "angle": -0.3000000000000078,
+              "rows": 32,
+              "cols": 72,
+              "pitch_x": 9.75,
+              "pitch_y": 9.75,
+              "threshold": 0.463,
+              "uncertain": 215,
+              "fill": 0.377,
+              "grid": "patterns/books/quinty1527_n49_b1.txt"
+            },
+            {
+              "name": "n49_b2",
+              "box": [
+                186,
+                114,
+                904,
+                1278
+              ],
+              "angle": -0.3000000000000078,
+              "rows": 33,
+              "cols": 72,
+              "pitch_x": 9.75,
+              "pitch_y": 9.75,
+              "threshold": 0.463,
+              "uncertain": 138,
+              "fill": 0.323,
+              "grid": "patterns/books/quinty1527_n49_b2.txt"
+            },
+            {
+              "name": "n49_b3",
+              "box": [
+                186,
+                114,
+                904,
+                1278
+              ],
+              "angle": -0.3000000000000078,
+              "rows": 33,
+              "cols": 73,
+              "pitch_x": 9.75,
+              "pitch_y": 9.75,
+              "threshold": 0.463,
+              "uncertain": 277,
+              "fill": 0.349,
+              "grid": "patterns/books/quinty1527_n49_b3.txt"
+            },
+            {
+              "name": "n49_b4",
+              "box": [
+                186,
+                114,
+                904,
+                1278
+              ],
+              "angle": -0.3000000000000078,
+              "rows": 12,
+              "cols": 73,
+              "pitch_x": 9.75,
+              "pitch_y": 9.75,
+              "threshold": 0.463,
+              "uncertain": 130,
+              "fill": 0.434,
+              "grid": "patterns/books/quinty1527_n49_b4.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1558
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n50",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n50/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n50_b1",
+              "box": [
+                160,
+                110,
+                874,
+                1256
+              ],
+              "angle": -0.20000000000000817,
+              "rows": 33,
+              "cols": 72,
+              "pitch_x": 9.83,
+              "pitch_y": 9.83,
+              "threshold": 0.455,
+              "uncertain": 170,
+              "fill": 0.279,
+              "grid": "patterns/books/quinty1527_n50_b1.txt"
+            },
+            {
+              "name": "n50_b2",
+              "box": [
+                160,
+                110,
+                874,
+                1256
+              ],
+              "angle": -0.20000000000000817,
+              "rows": 31,
+              "cols": 73,
+              "pitch_x": 9.83,
+              "pitch_y": 9.83,
+              "threshold": 0.455,
+              "uncertain": 153,
+              "fill": 0.304,
+              "grid": "patterns/books/quinty1527_n50_b2.txt"
+            },
+            {
+              "name": "n50_b3",
+              "box": [
+                160,
+                110,
+                874,
+                1256
+              ],
+              "angle": -0.20000000000000817,
+              "rows": 44,
+              "cols": 74,
+              "pitch_x": 9.83,
+              "pitch_y": 9.83,
+              "threshold": 0.455,
+              "uncertain": 426,
+              "fill": 0.43,
+              "grid": "patterns/books/quinty1527_n50_b3.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1563
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n51",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n51/mode/1up",
+      "attempts": [
+        {
+          "layout": "woodcut",
+          "candidates": [
+            {
+              "name": "n51_b1",
+              "box": [
+                192,
+                142,
+                907,
+                1264
+              ],
+              "angle": -8.881784197001252e-15,
+              "rows": 17,
+              "cols": 70,
+              "pitch_x": 10.28,
+              "pitch_y": 10.28,
+              "threshold": 0.478,
+              "uncertain": 149,
+              "fill": 0.332,
+              "grid": "patterns/books/quinty1527_n51_b1.txt"
+            },
+            {
+              "name": "n51_b2",
+              "box": [
+                192,
+                142,
+                907,
+                1264
+              ],
+              "angle": -8.881784197001252e-15,
+              "rows": 17,
+              "cols": 70,
+              "pitch_x": 10.28,
+              "pitch_y": 10.28,
+              "threshold": 0.478,
+              "uncertain": 84,
+              "fill": 0.332,
+              "grid": "patterns/books/quinty1527_n51_b2.txt"
+            },
+            {
+              "name": "n51_b3",
+              "box": [
+                192,
+                142,
+                907,
+                1264
+              ],
+              "angle": -8.881784197001252e-15,
+              "rows": 17,
+              "cols": 70,
+              "pitch_x": 10.28,
+              "pitch_y": 10.28,
+              "threshold": 0.478,
+              "uncertain": 142,
+              "fill": 0.236,
+              "grid": "patterns/books/quinty1527_n51_b3.txt"
+            },
+            {
+              "name": "n51_b4",
+              "box": [
+                192,
+                142,
+                907,
+                1264
+              ],
+              "angle": -8.881784197001252e-15,
+              "rows": 17,
+              "cols": 70,
+              "pitch_x": 10.28,
+              "pitch_y": 10.28,
+              "threshold": 0.478,
+              "uncertain": 82,
+              "fill": 0.287,
+              "grid": "patterns/books/quinty1527_n51_b4.txt"
+            },
+            {
+              "name": "n51_b5",
+              "box": [
+                192,
+                142,
+                907,
+                1264
+              ],
+              "angle": -8.881784197001252e-15,
+              "rows": 17,
+              "cols": 70,
+              "pitch_x": 10.28,
+              "pitch_y": 10.28,
+              "threshold": 0.478,
+              "uncertain": 130,
+              "fill": 0.239,
+              "grid": "patterns/books/quinty1527_n51_b5.txt"
+            },
+            {
+              "name": "n51_b6",
+              "box": [
+                192,
+                142,
+                907,
+                1264
+              ],
+              "angle": -8.881784197001252e-15,
+              "rows": 17,
+              "cols": 70,
+              "pitch_x": 10.28,
+              "pitch_y": 10.28,
+              "threshold": 0.478,
+              "uncertain": 134,
+              "fill": 0.279,
+              "grid": "patterns/books/quinty1527_n51_b6.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1554
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n52",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n52/mode/1up",
+      "attempts": [
+        {
+          "layout": "drawing",
+          "candidates": [
+            {
+              "name": "n52_d1",
+              "box": [
+                160,
+                10,
+                1067,
+                1532
+              ],
+              "angle": 0.0,
+              "rows": 202,
+              "cols": 120,
+              "pitch_x": 7.56,
+              "pitch_y": 7.56,
+              "threshold": 0.302,
+              "uncertain": 678,
+              "fill": 0.132,
+              "grid": "patterns/books/quinty1527_n52_d1.txt"
+            }
+          ]
+        }
+      ],
+      "image_dimensions": [
+        1067,
+        1563
+      ],
+      "status": "draft grid candidates"
+    },
+    {
+      "page": "n53",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n53/mode/1up",
+      "attempts": [],
+      "status": "front matter, binding or blank"
+    },
+    {
+      "page": "n54",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n54/mode/1up",
+      "attempts": [],
+      "status": "front matter, binding or blank"
+    },
+    {
+      "page": "n55",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n55/mode/1up",
+      "attempts": [],
+      "status": "front matter, binding or blank"
+    },
+    {
+      "page": "n56",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n56/mode/1up",
+      "attempts": [],
+      "status": "front matter, binding or blank"
+    },
+    {
+      "page": "n57",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n57/mode/1up",
+      "attempts": [],
+      "status": "front matter, binding or blank"
+    },
+    {
+      "page": "n58",
+      "source": "https://archive.org/details/quinty1527livrebnfbtv1b105260462/page/n58/mode/1up",
+      "attempts": [],
+      "status": "front matter, binding or blank"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-quinty1527",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b105260462",
+  "object": {
+    "code": "quinty1527",
+    "title": "Livre nouveau et subtil touchant l'art et science de brouderie",
+    "author": "Pierre Quinty (after Quentel)",
+    "place": "Cologne",
+    "year": "1527",
+    "holder": "Bibliothèque nationale de France",
+    "accession": "btv1b105260462",
+    "rights": "Public-domain historical designs",
+    "record_url": "https://gallica.bnf.fr/ark:/12148/btv1b105260462",
+    "status": "First pass · 104 draft grids on 42 pages"
+  },
+  "overview": {
+    "scan_pages": 59,
+    "pages_attempted": 42,
+    "pages_with_grids": 42
+  },
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "references": [],
+  "linked_records": [
+    {
+      "url": "https://archive.org/details/quinty1527livrebnfbtv1b105260462",
+      "role": "Exact BnF scan at Internet Archive"
+    }
+  ]
+}
