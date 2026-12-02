@@ -1,6 +1,6 @@
 # Livre nouveau et subtil touchant l'art et science de brouderie (1527)
 
-The [draft TXT gallery](https://sjonabok.github.io/sjonabok-data-quinty1527/) contains 104 candidate grids from 42 pages. The coverage pass inspected all 59 scans and ran the current reader on 42 design and alphabet pages. Grid dimensions, segmentation and overlap with other Quentel editions still need review.
+The [draft TXT gallery](https://sjonabok.github.io/data-quinty1527/) contains 104 candidate grids from 42 pages. The coverage pass inspected all 59 scans and ran the current reader on 42 design and alphabet pages. Grid dimensions, segmentation and overlap with other Quentel editions still need review.
 
 We fetched temporary page images via the [Internet Archive page-download route](https://archive.org/details/quinty1527livrebnfbtv1b105260462) from the [BnF copy](https://gallica.bnf.fr/ark:/12148/btv1b105260462). Most requests used `scale=4`; the initial samples n8, n16 and n24 used the native page download. The [coverage report](metadata/coverage.json) records the dimensions actually received, the source URL and the reader output for each page. Source scans and photograph overlays were discarded after processing.
 
